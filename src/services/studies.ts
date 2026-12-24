@@ -1,0 +1,3 @@
+getStudies = () => {
+  fetch("/estudies")
+}
